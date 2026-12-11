@@ -2,6 +2,7 @@
 
 Run **Alibaba / SkyworkAI SkyReels-V2 Diffusion-Forcing** (extended & infinite-length Text-to-Video) on **Google Colab** or **Kaggle** using either **ComfyUI** or **Direct Python**.
 
+[![Open Gradio Web UI in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deprofessorie/skyreels-v2-colab-studio/blob/main/skyreels_gradio_colab.ipynb)
 [![Open ComfyUI in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deprofessorie/skyreels-v2-colab-studio/blob/main/comfyui_skyreels_colab.ipynb)
 [![Open Direct Python in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deprofessorie/skyreels-v2-colab-studio/blob/main/skyreels_v2_colab.ipynb)
 
@@ -13,6 +14,7 @@ Both notebooks automatically detect `/content` (Colab) vs `/tmp` (Kaggle) and au
 
 | Notebook | Best For | A100 / L4 | Kaggle / Colab T4 (16 GB) |
 | :--- | :--- | :--- | :--- |
+| **[skyreels_gradio_colab.ipynb](skyreels_gradio_colab.ipynb)** | **Beginner-friendly Gradio Web UI** (Prompt + Duration slider + Download `.mp4`, no nodes!) | `SkyReels-V2-DF-14B-540P` (A100) | `SkyReels-V2-DF-1.3B-540P` |
 | **[comfyui_skyreels_colab.ipynb](comfyui_skyreels_colab.ipynb)** | Visual node workflows (`ComfyUI-WanVideoWrapper` + `VideoHelperSuite`) via Cloudflare Tunnel / `bore.pub` | `14B-540P_fp8_e4m3fn` | `1.3B-540P_fp32` |
 | **[skyreels_v2_colab.ipynb](skyreels_v2_colab.ipynb)** | Direct Python CLI (`generate_video_df.py`) with inline MP4 playback | `SkyReels-V2-DF-14B-540P` (A100) | `SkyReels-V2-DF-1.3B-540P` |
 
